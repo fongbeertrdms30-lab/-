@@ -1,0 +1,6 @@
+{
+  "name": "ระบบจัดการสต็อกสินค้า",
+  "description": "ระบบรับเข้า เบิกจ่าย แจ้งเตือนวัสดุคงเหลือ และรายงานข้อมูลสินค้า",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
